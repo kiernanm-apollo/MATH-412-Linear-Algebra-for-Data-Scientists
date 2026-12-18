@@ -1,5 +1,5 @@
 # MATH-412-Linear-Algebra-for-Data-Scientists
-Throughout the semester I designed a mini transformer. A mini transformer is a smaller Transformer used to learn and test attention math, matrix shapes, and training behavior without heavy compute. In AI, it speeds up prototyping, ablations, and teaching before scaling up to full models.
+Throughout the semester as a part of a class I designed a mini transformer. A mini transformer is a smaller Transformer used to learn and test attention math, matrix shapes, and training behavior without heavy compute. In AI, it speeds up prototyping, ablations, and teaching before scaling up to full models.
 
 A **mini transformer** is a compact, educational version of the Transformer architecture. Typically stripped down to one or a few layers, small embedding dimensions, and minimal or synthetic data. In AI, teams use them to prototype attention mechanics, debug matrix shapes and numerical stability, run ablations cheaply, and teach how modern LLMs work without GPU cluster overhead.
 
